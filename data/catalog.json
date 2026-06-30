@@ -1,0 +1,70 @@
+{
+  "git": {
+    "name": "Git",
+    "category": "Utilities & Open Source",
+    "min_disk_gb": 0.5,
+    "os_platform": "Windows",
+    "winget_id": "Git.Git",
+    "installer_url": "https://github.com/git-for-windows/git/releases/download/v2.43.0.windows.1/Git-2.43.0-64-bit.exe",
+    "requires_admin": false,
+    "approved": true
+  },
+  "notepad++": {
+    "name": "Notepad++",
+    "category": "Utilities & Open Source",
+    "min_disk_gb": 0.1,
+    "os_platform": "Windows",
+    "winget_id": "Notepad++.Notepad++",
+    "installer_url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.6.2/npp.8.6.2.Installer.x64.exe",
+    "requires_admin": false,
+    "approved": true
+  },
+  "vlc": {
+    "name": "VLC Media Player",
+    "category": "Utilities & Open Source",
+    "min_disk_gb": 0.2,
+    "os_platform": "Windows",
+    "winget_id": "VideoLAN.VLC",
+    "installer_url": "https://get.videolan.org/vlc/3.0.23/win64/vlc-3.0.23-win64.exe",
+    "requires_admin": false,
+    "approved": true
+  },
+  "chrome": {
+    "name": "Google Chrome",
+    "category": "Google",
+    "min_disk_gb": 0.5,
+    "os_platform": "Windows",
+    "winget_id": "Google.Chrome",
+    "installer_url": "https://dl.google.com/chrome/install/375.126/chrome_installer.exe",
+    "requires_admin": false,
+    "approved": true
+  },
+  "vs code": {
+    "name": "Visual Studio Code",
+    "category": "Microsoft",
+    "min_disk_gb": 1.0,
+    "os_platform": "Windows",
+    "winget_id": "Microsoft.VisualStudioCode",
+    "installer_url": "https://code.visualstudio.com/sha/download?build=stable&os=win32-x64-user",
+    "requires_admin": false,
+    "approved": true
+  },
+  "photoshop": {
+    "name": "Adobe Photoshop",
+    "category": "Adobe",
+    "min_disk_gb": 10.0,
+    "os_platform": "Windows",
+    "winget_id": "Adobe.Photoshop",
+    "requires_admin": true,
+    "approved": true
+  },
+  "docker": {
+    "name": "Docker Desktop",
+    "category": "Utilities & Open Source",
+    "min_disk_gb": 5.0,
+    "os_platform": "Windows",
+    "winget_id": "Docker.DockerDesktop",
+    "requires_admin": true,
+    "approved": true
+  }
+}

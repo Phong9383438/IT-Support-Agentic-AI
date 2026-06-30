@@ -1,0 +1,29 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment Variables (Contains sensitive API keys)
+.env
+
+# SQLite Databases & Runtime Data
+data/itsm_memory.db*
+data/tickets.db
+*.db
+*.db-shm
+*.db-wal
+
+# Chainlit upload files and cache
+.files/
+
+# Temp / Garbage files
+str
+scratch/
